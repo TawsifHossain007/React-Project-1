@@ -1,0 +1,20 @@
+.country{
+    border: 2px solid salmon;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.country-visited{
+    background-color: aqua ;
+    font-style: italic;
+    color: black;
+    
+}
+
+.buttons{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
